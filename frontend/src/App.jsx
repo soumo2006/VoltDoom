@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 import { soundEngine } from "./soundEngine";
 
-const API = "/api";
+const API = "https://voltdoom-zags.onrender.com/api";
 const VEHICLE_OPTIONS = [
   {
     value: "Compact-E1",
